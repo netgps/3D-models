@@ -1,5 +1,5 @@
 {
-  "activeClass": "1APIC-9",
+  "activeClass": "1APIC-10",
   "classes": {
     "1APIC-6": [
       {
@@ -3116,16 +3116,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 9.5,
-          "contP2": 0,
-          "comportement": 1,
+          "comportement": 2,
           "series": 0,
           "devoirs": 0,
           "participation": 1,
-          "observations": "tarl13",
           "postest": 2,
-          "pretest": 0
+          "contP1": 9.5,
+          "contP2": 0,
+          "observations": "tarl13"
         }
       },
       {
