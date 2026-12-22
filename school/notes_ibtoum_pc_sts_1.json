@@ -1,5 +1,5 @@
 {
-  "activeClass": "1APIC-11",
+  "activeClass": "1APIC-10",
   "classes": {
     "1APIC-6": [
       {
@@ -3848,16 +3848,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 6,
-          "contP2": 0,
-          "comportement": 12,
+          "comportement": 15,
           "series": 0,
           "devoirs": 0,
-          "participation": 12,
-          "observations": "tarl6",
+          "participation": 15,
           "postest": 2,
-          "pretest": 2
+          "contP1": 6,
+          "contP2": 0,
+          "observations": "tarl6"
         }
       },
       {
@@ -3956,16 +3954,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 18,
-          "contP3": 0,
-          "contP1": 16,
-          "contP2": 0,
-          "comportement": 16,
+          "comportement": 18,
           "series": 18,
           "devoirs": 10,
           "participation": 16,
-          "observations": "tarl3",
           "postest": 5,
-          "pretest": 1
+          "contP1": 16,
+          "contP2": 0,
+          "observations": "tarl3"
         }
       },
       {
@@ -4065,11 +4061,11 @@
         "birthPlace": "اغرم لعلام",
         "state": "Élève",
         "notes": {
-          "cahier": 0,
+          "cahier": 12,
           "comportement": 20,
           "series": 16,
           "devoirs": 0,
-          "participation": 17,
+          "participation": 20,
           "postest": 4,
           "contP1": 14,
           "contP2": 0,
@@ -4108,16 +4104,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 5,
-          "contP2": 0,
-          "comportement": 12,
+          "comportement": 15,
           "series": 0,
           "devoirs": 0,
-          "participation": 15,
-          "observations": "tarl7",
+          "participation": 16,
           "postest": 4,
-          "pretest": 2
+          "contP1": 5,
+          "contP2": 0,
+          "observations": "tarl7"
         }
       },
       {
@@ -4130,16 +4124,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 8.5,
-          "contP2": 0,
-          "comportement": 12,
+          "comportement": 15,
           "series": 0,
           "devoirs": 0,
-          "participation": 16,
-          "observations": "tarl6",
+          "participation": 19,
           "postest": 2,
-          "pretest": 0
+          "contP1": 8.5,
+          "contP2": 0,
+          "observations": "tarl6"
         }
       },
       {
@@ -4324,10 +4316,10 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "comportement": 10,
+          "comportement": 15,
           "series": 0,
           "devoirs": 0,
-          "participation": 10,
+          "participation": 15,
           "postest": 2,
           "contP1": 11.5,
           "contP2": 0,
@@ -4344,10 +4336,10 @@
         "state": "Élève",
         "notes": {
           "cahier": 18,
-          "comportement": 13,
+          "comportement": 15,
           "series": 18,
           "devoirs": 15,
-          "participation": 16,
+          "participation": 18,
           "postest": 0,
           "contP1": 4.5,
           "contP2": 0,
@@ -4495,7 +4487,7 @@
           "comportement": 17,
           "series": 0,
           "devoirs": 2,
-          "participation": 18,
+          "participation": 19,
           "postest": 2,
           "contP1": 8,
           "contP2": 0,
@@ -4554,16 +4546,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 12,
-          "contP2": 0,
-          "comportement": 14,
+          "comportement": 16,
           "series": 18,
           "devoirs": 10,
-          "participation": 14,
-          "observations": "tarl14",
+          "participation": 16,
           "postest": 3,
-          "pretest": 0
+          "contP1": 12,
+          "contP2": 0,
+          "observations": "tarl14"
         }
       }
     ],
