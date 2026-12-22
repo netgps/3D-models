@@ -1,5 +1,5 @@
 {
-  "activeClass": "1APIC-6",
+  "activeClass": "1APIC-11",
   "classes": {
     "1APIC-6": [
       {
@@ -800,16 +800,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 10,
-          "contP2": 0,
           "comportement": 8,
           "series": 0,
-          "devoirs": 0,
+          "devoirs": 5,
           "participation": 14,
-          "observations": "tarl10",
           "postest": 3,
-          "pretest": 0
+          "contP1": 10,
+          "contP2": 0,
+          "observations": "tarl10"
         }
       },
       {
@@ -1680,16 +1678,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 7,
-          "contP2": 0,
-          "comportement": 13,
+          "comportement": 18,
           "series": 0,
           "devoirs": 0,
-          "participation": 12,
-          "observations": "tarl12\n هادئ",
+          "participation": 13,
           "postest": 5,
-          "pretest": 1
+          "contP1": 7,
+          "contP2": 0,
+          "observations": "tarl12\n هادئ"
         }
       },
       {
@@ -2026,7 +2022,7 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "comportement": 15,
+          "comportement": 18,
           "series": 0,
           "devoirs": 0,
           "participation": 18,
@@ -3420,16 +3416,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 20,
-          "contP3": 0,
-          "contP1": 11,
-          "contP2": 0,
-          "comportement": 15,
+          "comportement": 18,
           "series": 20,
           "devoirs": 9,
           "participation": 18,
-          "observations": "tarl6",
           "postest": 2,
-          "pretest": 0
+          "contP1": 11,
+          "contP2": 0,
+          "observations": "tarl6"
         }
       },
       {
@@ -3507,17 +3501,15 @@
         "birthPlace": "BENI MELLAL",
         "state": "Élève",
         "notes": {
-          "cahier": 0,
-          "contP3": 0,
-          "contP1": 11.5,
-          "contP2": 0,
-          "comportement": 15,
+          "cahier": 16,
+          "comportement": 17,
           "series": 18,
           "devoirs": 9,
-          "participation": 13,
-          "observations": "tarl4",
+          "participation": 15,
           "postest": 2,
-          "pretest": 1
+          "contP1": 11.5,
+          "contP2": 0,
+          "observations": "tarl4"
         }
       },
       {
@@ -3814,16 +3806,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 7.75,
-          "contP2": 0,
-          "comportement": 0,
+          "comportement": 13,
           "series": 0,
           "devoirs": 0,
-          "participation": 0,
-          "observations": "",
+          "participation": 13,
           "postest": 0,
-          "pretest": 0
+          "contP1": 7.75,
+          "contP2": 0,
+          "observations": ""
         }
       }
     ],
@@ -3902,16 +3892,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 7,
-          "contP2": 0,
-          "comportement": 1,
+          "comportement": 10,
           "series": 0,
           "devoirs": 0,
-          "participation": 1,
-          "observations": "tarl13",
+          "participation": 10,
           "postest": 1,
-          "pretest": 1
+          "contP1": 7,
+          "contP2": 0,
+          "observations": "tarl13"
         }
       },
       {
@@ -4078,16 +4066,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 14,
-          "contP2": 0,
           "comportement": 20,
-          "series": 0,
+          "series": 16,
           "devoirs": 0,
           "participation": 17,
-          "observations": "tarl4",
           "postest": 4,
-          "pretest": 2
+          "contP1": 14,
+          "contP2": 0,
+          "observations": "tarl4"
         }
       },
       {
@@ -4338,16 +4324,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 11.5,
-          "contP2": 0,
-          "comportement": 1,
+          "comportement": 10,
           "series": 0,
           "devoirs": 0,
-          "participation": 1,
-          "observations": "tarl9",
+          "participation": 10,
           "postest": 2,
-          "pretest": 1
+          "contP1": 11.5,
+          "contP2": 0,
+          "observations": "tarl9"
         }
       },
       {
@@ -4550,16 +4534,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 7,
-          "contP2": 0,
           "comportement": 11,
-          "series": 0,
+          "series": 10,
           "devoirs": 0,
           "participation": 14,
-          "observations": "tarl13",
           "postest": 4,
-          "pretest": 1
+          "contP1": 7,
+          "contP2": 0,
+          "observations": "tarl13"
         }
       },
       {
@@ -5770,16 +5752,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 19.5,
-          "contP2": 0,
           "comportement": 14,
           "series": 18,
           "devoirs": 10,
-          "participation": 16,
-          "observations": "tarl7",
+          "participation": 17,
           "postest": 6,
-          "pretest": 1
+          "contP1": 19.5,
+          "contP2": 0,
+          "observations": "tarl7"
         }
       },
       {
@@ -5836,10 +5816,10 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "comportement": 10,
+          "comportement": 14,
           "series": 0,
           "devoirs": 0,
-          "participation": 16,
+          "participation": 18,
           "postest": 4,
           "contP1": 18,
           "contP2": 0,
@@ -6244,10 +6224,10 @@
         "state": "Élève",
         "notes": {
           "cahier": 14,
-          "comportement": 8,
-          "series": 8,
+          "comportement": 12,
+          "series": 15,
           "devoirs": 0,
-          "participation": 12,
+          "participation": 14,
           "postest": 4,
           "contP1": 10.5,
           "contP2": 0,
@@ -6264,8 +6244,8 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "comportement": 9,
-          "series": 0,
+          "comportement": 12,
+          "series": 15,
           "devoirs": 0,
           "participation": 12,
           "postest": 3,
@@ -6372,16 +6352,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
+          "comportement": 12,
+          "series": 15,
+          "devoirs": 0,
+          "participation": 12,
+          "postest": 2,
           "contP1": 20,
           "contP2": 0,
-          "comportement": 6,
-          "series": 0,
-          "devoirs": 0,
-          "participation": 8,
-          "observations": "tarl11",
-          "postest": 2,
-          "pretest": 4
+          "observations": "tarl11"
         }
       },
       {
@@ -6482,10 +6460,10 @@
         "state": "Élève",
         "notes": {
           "cahier": 18,
-          "comportement": 12,
+          "comportement": 14,
           "series": 15,
           "devoirs": 0,
-          "participation": 13,
+          "participation": 15,
           "postest": 3,
           "contP1": 16.5,
           "contP2": 0,
@@ -6542,16 +6520,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 20,
-          "contP3": 0,
-          "contP1": 16.75,
-          "contP2": 0,
-          "comportement": 12,
+          "comportement": 14,
           "series": 20,
           "devoirs": 0,
           "participation": 16,
-          "observations": "tarl7",
           "postest": 3,
-          "pretest": 1
+          "contP1": 16.75,
+          "contP2": 0,
+          "observations": "tarl7"
         }
       },
       {
@@ -6652,16 +6628,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 20,
-          "contP3": 0,
-          "contP1": 18,
-          "contP2": 0,
-          "comportement": 18,
+          "comportement": 20,
           "series": 20,
           "devoirs": 10,
-          "participation": 18,
-          "observations": "tarl1",
+          "participation": 20,
           "postest": 3,
-          "pretest": 1
+          "contP1": 18,
+          "contP2": 0,
+          "observations": "tarl1"
         }
       },
       {
@@ -6932,16 +6906,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 18,
-          "contP3": 0,
-          "contP1": 10.5,
-          "contP2": 0,
-          "comportement": 12,
+          "comportement": 16,
           "series": 18,
           "devoirs": 0,
-          "participation": 15,
-          "observations": "tarl5",
+          "participation": 16,
           "postest": 3,
-          "pretest": 1
+          "contP1": 10.5,
+          "contP2": 0,
+          "observations": "tarl5"
         }
       },
       {
@@ -7000,16 +6972,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 19,
-          "contP3": 0,
-          "contP1": 19.5,
-          "contP2": 0,
-          "comportement": 12,
+          "comportement": 15,
           "series": 19,
           "devoirs": 0,
           "participation": 15,
-          "observations": "",
           "postest": 5,
-          "pretest": 0
+          "contP1": 19.5,
+          "contP2": 0,
+          "observations": ""
         }
       },
       {
@@ -7107,17 +7077,15 @@
         "birthPlace": "قصبة تادلة",
         "state": "Élève",
         "notes": {
-          "cahier": 0,
-          "contP3": 0,
-          "contP1": 13.5,
-          "contP2": 0,
+          "cahier": 15,
           "comportement": 11,
-          "series": 0,
+          "series": 14,
           "devoirs": 0,
           "participation": 12,
-          "observations": "tarl10",
           "postest": 3,
-          "pretest": 0
+          "contP1": 13.5,
+          "contP2": 0,
+          "observations": "tarl10"
         }
       },
       {
@@ -7299,17 +7267,15 @@
         "birthPlace": "",
         "state": "Élève",
         "notes": {
-          "cahier": 0,
-          "contP3": 0,
-          "contP1": 15.25,
-          "contP2": 0,
+          "cahier": 15,
           "comportement": 7,
           "series": 0,
           "devoirs": 0,
           "participation": 9,
-          "observations": "tarl11",
           "postest": 4,
-          "pretest": 0
+          "contP1": 15.25,
+          "contP2": 0,
+          "observations": "tarl11"
         }
       },
       {
@@ -7343,17 +7309,15 @@
         "birthPlace": "تيسي نايت اعلي وابراهيم دير القصيبة",
         "state": "Élève",
         "notes": {
-          "cahier": 0,
-          "contP3": 0,
-          "contP1": 12,
-          "contP2": 0,
-          "comportement": 12,
+          "cahier": 15,
+          "comportement": 14,
           "series": 0,
           "devoirs": 0,
           "participation": 18,
-          "observations": "tarl4",
           "postest": 2,
-          "pretest": 3
+          "contP1": 12,
+          "contP2": 0,
+          "observations": "tarl4"
         }
       },
       {
@@ -7646,10 +7610,10 @@
         "state": "Élève",
         "notes": {
           "cahier": 18,
-          "comportement": 14,
+          "comportement": 18,
           "series": 18,
           "devoirs": 0,
-          "participation": 16,
+          "participation": 18,
           "postest": 5,
           "contP1": 19,
           "contP2": 0,
@@ -7728,16 +7692,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 16,
-          "contP3": 0,
+          "comportement": 16,
+          "series": 16,
+          "devoirs": 0,
+          "participation": 15,
+          "postest": 4,
           "contP1": 14.75,
           "contP2": 0,
-          "comportement": 12,
-          "series": 0,
-          "devoirs": 0,
-          "participation": 12,
-          "observations": "tarl3",
-          "postest": 4,
-          "pretest": 1
+          "observations": "tarl3"
         }
       },
       {
