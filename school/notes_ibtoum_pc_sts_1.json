@@ -1,5 +1,5 @@
 {
-  "activeClass": "1APIC-10",
+  "activeClass": "Activites",
   "classes": {
     "1APIC-6": [
       {
@@ -3130,16 +3130,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 20,
-          "contP3": 0,
-          "contP1": 7.75,
-          "contP2": 0,
           "comportement": 15,
           "series": 20,
-          "devoirs": 0,
+          "devoirs": 5,
           "participation": 17,
-          "observations": "tarl7",
           "postest": 3,
-          "pretest": 2
+          "contP1": 7.75,
+          "contP2": 0,
+          "observations": "tarl7"
         }
       },
       {
@@ -6982,16 +6980,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 17,
-          "contP3": 0,
-          "contP1": 9.25,
-          "contP2": 0,
           "comportement": 12,
-          "series": 0,
+          "series": 15,
           "devoirs": 0,
           "participation": 14,
-          "observations": "tarl5",
           "postest": 1,
-          "pretest": 3
+          "contP1": 9.25,
+          "contP2": 0,
+          "observations": "tarl5"
         }
       },
       {
@@ -7790,16 +7786,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 13,
-          "contP2": 0,
-          "comportement": 8,
+          "comportement": 5,
           "series": 0,
           "devoirs": 0,
           "participation": 8,
-          "observations": "tarl11",
           "postest": 3,
-          "pretest": 0
+          "contP1": 13,
+          "contP2": 0,
+          "observations": "tarl11"
         }
       },
       {
@@ -7832,16 +7826,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 13,
-          "contP2": 0,
-          "comportement": 8,
+          "comportement": 5,
           "series": 0,
           "devoirs": 0,
           "participation": 8,
-          "observations": "tarl12",
           "postest": 5,
-          "pretest": 0
+          "contP1": 13,
+          "contP2": 0,
+          "observations": "tarl12"
         }
       },
       {
@@ -7960,7 +7952,7 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "comportement": 8,
+          "comportement": 5,
           "series": 0,
           "devoirs": 0,
           "participation": 13,
@@ -8067,17 +8059,15 @@
         "birthPlace": "تانوغة",
         "state": "Élève",
         "notes": {
-          "cahier": 0,
-          "contP3": 0,
-          "contP1": 11.75,
-          "contP2": 0,
+          "cahier": 13,
           "comportement": 14,
           "series": 0,
           "devoirs": 0,
           "participation": 12,
-          "observations": "tarl6",
           "postest": 3,
-          "pretest": 0
+          "contP1": 11.75,
+          "contP2": 0,
+          "observations": "tarl6"
         }
       },
       {
@@ -8090,16 +8080,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 13.5,
-          "contP2": 0,
           "comportement": 5,
           "series": 0,
           "devoirs": 0,
-          "participation": 11,
-          "observations": "tarl1\nالثرثرة المستمرة",
+          "participation": 18,
           "postest": 4,
-          "pretest": 3
+          "contP1": 13.5,
+          "contP2": 0,
+          "observations": "tarl1\nالثرثرة المستمرة"
         }
       },
       {
@@ -8201,7 +8189,7 @@
         "notes": {
           "cahier": 0,
           "comportement": 9,
-          "series": 15,
+          "series": 10,
           "devoirs": 0,
           "participation": 9,
           "postest": 4,
@@ -8460,16 +8448,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 15.25,
-          "contP2": 0,
           "comportement": 12,
-          "series": 0,
+          "series": 15,
           "devoirs": 0,
           "participation": 12,
-          "observations": "tarl10",
           "postest": 5,
-          "pretest": 0
+          "contP1": 15.25,
+          "contP2": 0,
+          "observations": "tarl10"
         }
       },
       {
@@ -8548,16 +8534,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 15,
-          "contP2": 0,
-          "comportement": 7,
+          "comportement": 4,
           "series": 0,
           "devoirs": 0,
           "participation": 7,
-          "observations": "tarl12",
           "postest": 2,
-          "pretest": 1
+          "contP1": 15,
+          "contP2": 0,
+          "observations": "tarl12"
         }
       },
       {
@@ -8594,14 +8578,14 @@
         "state": "Délégué",
         "notes": {
           "cahier": 0,
-          "controls": 0,
-          "comportement": 0,
+          "comportement": 20,
           "series": 0,
           "devoirs": 0,
-          "participation": 0,
-          "observations": "tarl3.3",
+          "participation": 20,
           "postest": 0,
-          "pretest": 0
+          "contP1": 0,
+          "contP2": 0,
+          "observations": "tarl3.3"
         }
       },
       {
@@ -8614,14 +8598,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "controls": 0,
-          "comportement": 0,
+          "comportement": 20,
           "series": 0,
           "devoirs": 0,
-          "participation": 0,
-          "observations": "tarl3.8",
+          "participation": 20,
           "postest": 0,
-          "pretest": 0
+          "contP1": 0,
+          "contP2": 0,
+          "observations": "tarl3.8"
         }
       },
       {
@@ -8734,14 +8718,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "controls": 0,
-          "comportement": 0,
+          "comportement": 20,
           "series": 0,
           "devoirs": 0,
-          "participation": 0,
-          "observations": "tarl 3.6",
+          "participation": 20,
           "postest": 0,
-          "pretest": 0
+          "contP1": 0,
+          "contP2": 0,
+          "observations": "tarl 3.6"
         }
       },
       {
@@ -8782,6 +8766,266 @@
           "observations": "tarl3.6",
           "postest": 0,
           "pretest": 0
+        }
+      },
+      {
+        "id": "11",
+        "name": "بوحي علي",
+        "massar": "E184030246",
+        "gender": "ذكر",
+        "birthDate": "2012-10-06",
+        "birthPlace": "ناوور",
+        "state": "Élève",
+        "notes": {
+          "cahier": 0,
+          "postest": 0,
+          "contP1": 0,
+          "contP2": 0,
+          "comportement": 0,
+          "series": 0,
+          "devoirs": 0,
+          "participation": 0,
+          "observations": ""
+        }
+      },
+      {
+        "id": "12",
+        "name": "سغزاف أنور",
+        "massar": "E182030838",
+        "gender": "ذكر",
+        "birthDate": "2012-12-15",
+        "birthPlace": "اغرم العلام",
+        "state": "Élève",
+        "notes": {
+          "cahier": 0,
+          "postest": 0,
+          "contP1": 0,
+          "contP2": 0,
+          "comportement": 0,
+          "series": 0,
+          "devoirs": 0,
+          "participation": 0,
+          "observations": ""
+        }
+      },
+      {
+        "id": "13",
+        "name": "العطاوي عمران",
+        "massar": "E194087523",
+        "gender": "ذكر",
+        "birthDate": "2014-05-12",
+        "birthPlace": "القصيبة",
+        "state": "Élève",
+        "notes": {
+          "cahier": 0,
+          "comportement": 20,
+          "series": 0,
+          "devoirs": 0,
+          "participation": 20,
+          "postest": 0,
+          "contP1": 0,
+          "contP2": 0,
+          "observations": ""
+        }
+      },
+      {
+        "id": "14",
+        "name": "الوالي خالد",
+        "massar": "E168053025",
+        "gender": "ذكر",
+        "birthDate": "2010-11-27",
+        "birthPlace": "الداخلة",
+        "state": "Élève",
+        "notes": {
+          "cahier": 0,
+          "postest": 0,
+          "contP1": 0,
+          "contP2": 0,
+          "comportement": 0,
+          "series": 0,
+          "devoirs": 0,
+          "participation": 0,
+          "observations": ""
+        }
+      },
+      {
+        "id": "15",
+        "name": "أهرمي وليد",
+        "massar": "E178055315",
+        "gender": "ذكر",
+        "birthDate": "2011-10-07",
+        "birthPlace": "جماعة أسول",
+        "state": "Élève",
+        "notes": {
+          "cahier": 0,
+          "postest": 0,
+          "contP1": 0,
+          "contP2": 0,
+          "comportement": 0,
+          "series": 0,
+          "devoirs": 0,
+          "participation": 0,
+          "observations": ""
+        }
+      },
+      {
+        "id": "16",
+        "name": "أومادا اسماعيل",
+        "massar": "E170055896",
+        "gender": "ذكر",
+        "birthDate": "2011-11-01",
+        "birthPlace": "القصيبة",
+        "state": "Élève",
+        "notes": {
+          "cahier": 0,
+          "postest": 0,
+          "contP1": 0,
+          "contP2": 0,
+          "comportement": 0,
+          "series": 0,
+          "devoirs": 0,
+          "participation": 0,
+          "observations": ""
+        }
+      },
+      {
+        "id": "17",
+        "name": "أعقى محمد",
+        "massar": "E170055288",
+        "gender": "ذكر",
+        "birthDate": "2011-08-01",
+        "birthPlace": "قصر ممارغن تنغير",
+        "state": "Élève",
+        "notes": {
+          "cahier": 0,
+          "postest": 0,
+          "contP1": 0,
+          "contP2": 0,
+          "comportement": 0,
+          "series": 0,
+          "devoirs": 0,
+          "participation": 0,
+          "observations": ""
+        }
+      },
+      {
+        "id": "18",
+        "name": "سلام أيوب",
+        "massar": "E185030937",
+        "gender": "ذكر",
+        "birthDate": "2012-11-20",
+        "birthPlace": "قصبة تادلة",
+        "state": "Élève",
+        "notes": {
+          "cahier": 0,
+          "postest": 0,
+          "contP1": 0,
+          "contP2": 0,
+          "comportement": 0,
+          "series": 0,
+          "devoirs": 0,
+          "participation": 0,
+          "observations": ""
+        }
+      },
+      {
+        "id": "19",
+        "name": "أيت منصور بلال",
+        "massar": "E176026865",
+        "gender": "ذكر",
+        "birthDate": "2011-08-04",
+        "birthPlace": "اغرم العلام",
+        "state": "Élève",
+        "notes": {
+          "cahier": 0,
+          "postest": 0,
+          "contP1": 0,
+          "contP2": 0,
+          "comportement": 0,
+          "series": 0,
+          "devoirs": 0,
+          "participation": 0,
+          "observations": ""
+        }
+      },
+      {
+        "id": "20",
+        "name": "وفيق ياسين",
+        "massar": "E174032973",
+        "gender": "ذكر",
+        "birthDate": "2011-11-16",
+        "birthPlace": "قصبة تادلة",
+        "state": "Élève",
+        "notes": {
+          "cahier": 0,
+          "postest": 0,
+          "contP1": 0,
+          "contP2": 0,
+          "comportement": 0,
+          "series": 0,
+          "devoirs": 0,
+          "participation": 0,
+          "observations": ""
+        }
+      },
+      {
+        "id": "21",
+        "name": "ابن نحيلة يوسف",
+        "massar": "E183036707",
+        "gender": "ذكر",
+        "birthDate": "2013-02-28",
+        "birthPlace": "القصيبة",
+        "state": "Élève",
+        "notes": {
+          "cahier": 0,
+          "postest": 0,
+          "contP1": 0,
+          "contP2": 0,
+          "comportement": 0,
+          "series": 0,
+          "devoirs": 0,
+          "participation": 0,
+          "observations": ""
+        }
+      },
+      {
+        "id": "22",
+        "name": "ويري ابراهيم",
+        "massar": "E183030863",
+        "gender": "ذكر",
+        "birthDate": "2012-07-03",
+        "birthPlace": "",
+        "state": "Élève",
+        "notes": {
+          "cahier": 0,
+          "postest": 0,
+          "contP1": 0,
+          "contP2": 0,
+          "comportement": 0,
+          "series": 0,
+          "devoirs": 0,
+          "participation": 0,
+          "observations": ""
+        }
+      },
+      {
+        "id": "23",
+        "name": "الحمداوي سعد",
+        "massar": "E204022627",
+        "gender": "ذكر",
+        "birthDate": "2014-05-26",
+        "birthPlace": "قصبة تادلة",
+        "state": "Élève",
+        "notes": {
+          "cahier": 0,
+          "postest": 0,
+          "contP1": 0,
+          "contP2": 0,
+          "comportement": 0,
+          "series": 0,
+          "devoirs": 0,
+          "participation": 0,
+          "observations": ""
         }
       }
     ]
