@@ -1,5 +1,5 @@
 {
-  "activeClass": "2APIC-8",
+  "activeClass": "1APIC-8",
   "classes": {
     "1APIC-6": [
       {
@@ -416,16 +416,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 20,
-          "contP3": 0,
-          "contP1": 9,
-          "contP2": 0,
-          "comportement": 15,
+          "comportement": 9,
           "series": 20,
           "devoirs": 0,
-          "participation": 16,
-          "observations": "tarl5",
+          "participation": 14,
           "postest": 4,
-          "pretest": 1
+          "contP1": 9,
+          "contP2": 0,
+          "observations": "tarl5"
         }
       },
       {
@@ -482,7 +480,7 @@
           "cahier": 20,
           "comportement": 20,
           "series": 18,
-          "devoirs": 5,
+          "devoirs": 10,
           "participation": 20,
           "postest": 3,
           "contP1": 14.5,
@@ -544,16 +542,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 5.5,
-          "contP2": 0,
-          "comportement": 6,
+          "comportement": 9,
           "series": 0,
           "devoirs": 0,
-          "participation": 7,
-          "observations": "tarl10",
+          "participation": 9,
           "postest": 4,
-          "pretest": 1
+          "contP1": 5.5,
+          "contP2": 0,
+          "observations": "tarl10"
         }
       },
       {
@@ -628,16 +624,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 20,
-          "contP3": 0,
-          "contP1": 12,
-          "contP2": 0,
-          "comportement": 20,
+          "comportement": 16,
           "series": 20,
           "devoirs": 10,
           "participation": 20,
-          "observations": "tarl1",
           "postest": 4,
-          "pretest": 1
+          "contP1": 12,
+          "contP2": 0,
+          "observations": "tarl1"
         }
       },
       {
@@ -2064,16 +2058,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 19,
-          "contP3": 0,
-          "contP1": 12.5,
-          "contP2": 0,
-          "comportement": 10,
+          "comportement": 13,
           "series": 19,
           "devoirs": 0,
           "participation": 15,
-          "observations": "tarl6\nمحادثات جانبية",
           "postest": 3,
-          "pretest": 1
+          "contP1": 12.5,
+          "contP2": 0,
+          "observations": "tarl6\nمحادثات جانبية"
         }
       },
       {
@@ -5005,7 +4997,7 @@
         "birthPlace": "ايخوربا",
         "state": "Élève",
         "notes": {
-          "cahier": 0,
+          "cahier": 16,
           "comportement": 18,
           "series": 13,
           "devoirs": 0,
@@ -5048,16 +5040,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 16,
-          "contP3": 0,
-          "contP1": 17.75,
-          "contP2": 0,
-          "comportement": 16,
+          "comportement": 18,
           "series": 18,
           "devoirs": 10,
           "participation": 12,
-          "observations": "tarl1",
           "postest": 6,
-          "pretest": 2
+          "contP1": 17.75,
+          "contP2": 0,
+          "observations": "tarl1"
         }
       },
       {
