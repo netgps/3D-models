@@ -1,5 +1,5 @@
 {
-  "activeClass": "1APIC-11",
+  "activeClass": "2APIC-11",
   "classes": {
     "1APIC-6": [
       {
@@ -3160,16 +3160,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 6.5,
-          "contP2": 0,
           "comportement": 11,
-          "series": 0,
+          "series": 18,
           "devoirs": 0,
           "participation": 12,
-          "observations": "tarl7",
           "postest": 2,
-          "pretest": 0
+          "contP1": 6.5,
+          "contP2": 0,
+          "observations": "tarl7"
         }
       },
       {
@@ -3523,17 +3521,15 @@
         "birthPlace": "بني ملال",
         "state": "Élève",
         "notes": {
-          "cahier": 0,
-          "contP3": 0,
-          "contP1": 6.5,
-          "contP2": 0,
+          "cahier": 11,
           "comportement": 13,
           "series": 18,
           "devoirs": 10,
           "participation": 14,
-          "observations": "tarl7",
           "postest": 3,
-          "pretest": 1
+          "contP1": 6.5,
+          "contP2": 0,
+          "observations": "tarl7"
         }
       },
       {
@@ -3737,7 +3733,7 @@
         "birthPlace": "اغرم العلام",
         "state": "Élève",
         "notes": {
-          "cahier": 0,
+          "cahier": 12,
           "comportement": 13,
           "series": 0,
           "devoirs": 0,
@@ -6916,10 +6912,10 @@
         "state": "Élève",
         "notes": {
           "cahier": 17,
-          "comportement": 11,
+          "comportement": 9,
           "series": 14,
           "devoirs": 0,
-          "participation": 12,
+          "participation": 9,
           "postest": 3,
           "contP1": 13.5,
           "contP2": 0,
@@ -7683,7 +7679,7 @@
         "birthPlace": "ايت اسحاق",
         "state": "Élève",
         "notes": {
-          "cahier": 0,
+          "cahier": 12,
           "comportement": 5,
           "series": 0,
           "devoirs": 0,
@@ -7703,17 +7699,15 @@
         "birthPlace": "تيسي نايت إيكو - دير القصيبة",
         "state": "Élève",
         "notes": {
-          "cahier": 0,
-          "contP3": 0,
+          "cahier": 13,
+          "comportement": 10,
+          "series": 13,
+          "devoirs": 0,
+          "participation": 10,
+          "postest": 4,
           "contP1": 7.5,
           "contP2": 0,
-          "comportement": 1,
-          "series": 0,
-          "devoirs": 0,
-          "participation": 1,
-          "observations": "tarl12",
-          "postest": 4,
-          "pretest": 2
+          "observations": "tarl12"
         }
       },
       {
@@ -7725,7 +7719,7 @@
         "birthPlace": "بوصيعان",
         "state": "Élève",
         "notes": {
-          "cahier": 0,
+          "cahier": 16,
           "comportement": 20,
           "series": 0,
           "devoirs": 0,
@@ -7745,7 +7739,7 @@
         "birthPlace": "القصيبة بني ملال",
         "state": "Élève",
         "notes": {
-          "cahier": 0,
+          "cahier": 17,
           "comportement": 20,
           "series": 0,
           "devoirs": 0,
@@ -7789,7 +7783,7 @@
         "notes": {
           "cahier": 0,
           "comportement": 5,
-          "series": 0,
+          "series": 14,
           "devoirs": 0,
           "participation": 13,
           "postest": 2,
@@ -7808,16 +7802,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 8,
-          "contP2": 0,
           "comportement": 14,
-          "series": 0,
+          "series": 17,
           "devoirs": 10,
           "participation": 12,
-          "observations": "tarl9",
           "postest": 4,
-          "pretest": 0
+          "contP1": 8,
+          "contP2": 0,
+          "observations": "tarl9"
         }
       },
       {
@@ -7830,16 +7822,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 10.75,
-          "contP2": 0,
           "comportement": 12,
-          "series": 0,
+          "series": 16,
           "devoirs": 0,
           "participation": 12,
-          "observations": "",
           "postest": 4,
-          "pretest": 0
+          "contP1": 10.75,
+          "contP2": 0,
+          "observations": ""
         }
       },
       {
@@ -7893,9 +7883,9 @@
         "birthPlace": "تانوغة",
         "state": "Élève",
         "notes": {
-          "cahier": 13,
+          "cahier": 14,
           "comportement": 14,
-          "series": 0,
+          "series": 18,
           "devoirs": 0,
           "participation": 12,
           "postest": 3,
@@ -7915,7 +7905,7 @@
         "notes": {
           "cahier": 0,
           "comportement": 5,
-          "series": 0,
+          "series": 14,
           "devoirs": 0,
           "participation": 18,
           "postest": 4,
@@ -7995,17 +7985,15 @@
         "birthPlace": "اغبالة",
         "state": "Élève",
         "notes": {
-          "cahier": 0,
-          "contP3": 0,
-          "contP1": 16.5,
-          "contP2": 0,
-          "comportement": 9,
-          "series": 0,
+          "cahier": 17,
+          "comportement": 10,
+          "series": 18,
           "devoirs": 0,
           "participation": 16,
-          "observations": "tarl6",
           "postest": 6,
-          "pretest": 2
+          "contP1": 16.5,
+          "contP2": 0,
+          "observations": "tarl6"
         }
       },
       {
@@ -8019,7 +8007,7 @@
         "notes": {
           "cahier": 0,
           "comportement": 9,
-          "series": 10,
+          "series": 14,
           "devoirs": 0,
           "participation": 9,
           "postest": 4,
@@ -8081,7 +8069,7 @@
         "notes": {
           "cahier": 16,
           "comportement": 12,
-          "series": 0,
+          "series": 14,
           "devoirs": 0,
           "participation": 12,
           "postest": 3,
@@ -8101,7 +8089,7 @@
         "notes": {
           "cahier": 15,
           "comportement": 20,
-          "series": 0,
+          "series": 15,
           "devoirs": 9,
           "participation": 15,
           "postest": 4,
@@ -8141,17 +8129,15 @@
         "birthPlace": "القصيبة",
         "state": "Élève",
         "notes": {
-          "cahier": 15,
-          "contP3": 0,
-          "contP1": 14,
-          "contP2": 0,
+          "cahier": 16,
           "comportement": 12,
           "series": 16,
           "devoirs": 9,
           "participation": 14,
-          "observations": "tarl1",
           "postest": 5,
-          "pretest": 2
+          "contP1": 14,
+          "contP2": 0,
+          "observations": "tarl1"
         }
       },
       {
@@ -8186,7 +8172,7 @@
         "state": "Élève",
         "notes": {
           "cahier": 20,
-          "comportement": 20,
+          "comportement": 18,
           "series": 20,
           "devoirs": 0,
           "participation": 20,
@@ -8332,16 +8318,14 @@
         "state": "Élève",
         "notes": {
           "cahier": 0,
-          "contP3": 0,
-          "contP1": 14.5,
-          "contP2": 0,
           "comportement": 6,
-          "series": 0,
+          "series": 10,
           "devoirs": 0,
           "participation": 16,
-          "observations": "tarl6",
           "postest": 4,
-          "pretest": 1
+          "contP1": 14.5,
+          "contP2": 0,
+          "observations": "tarl6"
         }
       },
       {
